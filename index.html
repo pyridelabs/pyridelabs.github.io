@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Welcome to Pyride Labs - Open Source Software and Package Publishing</title>
+  <meta name="description" content="Welcome to Pyride Labs — an open-source software and package publishing platform dedicated to corporate-grade security solutions." />
+  <style>
+    :root{--bg:#121212;--card:#1f2937;--accent:#3b82f6;--glass:rgba(255,255,255,0.1)}
+    *{box-sizing:border-box}
+    html,body{height:100%;margin:0;font-family:"Segoe UI", Tahoma, Geneva, Verdana, sans-serif; background:radial-gradient(circle at 10% 10%, rgba(59,130,246,0.1), transparent 10%), var(--bg); color:#f1f5f9}
+    .wrap{min-height:100%;display:flex;align-items:center;justify-content:center;padding:48px}
+    .card{width:100%;max-width:860px;background:linear-gradient(180deg, rgba(255,255,255,0.03), rgba(255,255,255,0.02));border-radius:16px;padding:36px;border:1px solid rgba(255,255,255,0.05);backdrop-filter: blur(6px);box-shadow: 0 10px 30px rgba(0,0,0,0.4)}
+    .row{display:flex;gap:28px;align-items:center}
+    .hero{flex:1}
+    h1{margin:0 0 12px 0;font-size: clamp(24px, 4.4vw, 40px);letter-spacing:-0.02em;color: #3b82f6;}
+    p.lead{margin:0 0 18px 0;opacity:0.8; font-size: 1.1rem; color: #e0e7ff;}
+    .btn{display:inline-block;padding:12px 20px;border-radius:999px;text-decoration:none;font-weight:600;background:linear-gradient(90deg,var(--accent),#2563eb);color:#ffffff;box-shadow:0 6px 18px rgba(59,130,246,0.1);}
+    .dino{width:220px;flex-shrink:0}
+    footer{margin-top:18px;font-size:14px;opacity:0.7;color: #9ca3af;}
+    footer a{color: #2563eb;text-decoration: none;}
+    footer a:hover{text-decoration: underline;}
+    /* small animation */
+    .dino svg{display:block}
+    @media (max-width:720px){.row{flex-direction:column-reverse;align-items:flex-start}.dino{width:160px}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <main class="card" role="main">
+      <div class="row">
+        <div class="hero">
+          <h1>Welcome to <em>Pyride Labs</em></h1>
+          <p class="lead">Open-source software and package publishing platform tailored for corporate-grade security and seamless integration.</p>
+          <a class="btn" href="#" onclick="alert('You reached Pyride Labs — secure, scalable, and open-source!')">Explore</a>
+        </div>
+        <div class="dino" aria-hidden="true">
+          <!-- Simple, professional dino SVG (consider replacing with a more corporate-themed illustration) -->
+          <svg viewBox="0 0 200 120" xmlns="http://www.w3.org/2000/svg" width="100%">
+            <g transform="translate(0,8)">
+              <ellipse cx="48" cy="96" rx="44" ry="14" fill="rgba(0,0,0,0.25)" />
+              <g transform="translate(10,0)">
+                <path d="M20 80 C10 80 8 60 18 56 C30 52 44 52 62 58 C78 63 92 64 108 56 C116 52 128 46 146 46 C162 46 172 56 172 72 C172 84 162 92 150 96" fill="#3b82f6" stroke="#2563eb" stroke-width="2"/>
+                <circle cx="48" cy="46" r="10" fill="#2563eb" />
+                <circle cx="54" cy="44" r="2" fill="#061618" />
+                <path d="M18 56 C4 48 0 34 16 30 C24 28 36 28 46 30" stroke="#2563eb" stroke-width="3" fill="none"/>
+                <!-- spikes -->
+                <path d="M18 36 L10 24 L18 20" fill="#93c5fd" stroke="#2563eb" stroke-width="1"/>
+                <path d="M36 34 L28 22 L36 18" fill="#93c5fd" stroke="#2563eb" stroke-width="1"/>
+                <path d="M60 36 L52 24 L60 20" fill="#93c5fd" stroke="#2563eb" stroke-width="1"/>
+              </g>
+            </g>
+          </svg>
+        </div>
+      </div>
+    </main>
+  </div>
+</body>
+</html>
